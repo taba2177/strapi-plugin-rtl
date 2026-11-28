@@ -12,6 +12,8 @@ Icon
 .Trashes
 ._*
 
+.mcp.json
+
 
 ############################
 # Linux
